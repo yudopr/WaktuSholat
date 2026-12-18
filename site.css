@@ -12,7 +12,7 @@ body { width: 94%; max-width: 1400px; margin: 0 auto }
 header, header strong, main, nav, footer, .bar, li { display: flex; align-items: center }
 header, main, footer { justify-content: space-between }
 header { padding: 1.3rem 0 1.9rem; font-size: 1.2rem }
-header a { font-size: max(8px, 30%); padding-block: 10px }
+header a { font-size: 8px; padding-block: 10px }
 header strong { font: bold 2.2rem var(--serif); letter-spacing: -.04em; gap: .65rem }
 header img { width: 2.9rem; background: var(--green); border-radius: 28%; padding: .35rem }
 a { color: var(--green); text-decoration: none; font-weight: 600 }
