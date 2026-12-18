@@ -12,6 +12,7 @@ body { width: 94%; max-width: 1400px; margin: 0 auto }
 header, header strong, main, nav, footer, .bar, li { display: flex; align-items: center }
 header, main, footer { justify-content: space-between }
 header { padding: 1.3rem 0 1.9rem; font-size: 1.2rem }
+header a { font-size: max(8px, 30%); padding-block: 10px }
 header strong { font: bold 2.2rem var(--serif); letter-spacing: -.04em; gap: .65rem }
 header img { width: 2.9rem; background: var(--green); border-radius: 28%; padding: .35rem }
 a { color: var(--green); text-decoration: none; font-weight: 600 }
@@ -90,7 +91,6 @@ h2 { font: bold 1.52rem var(--serif); margin: 0 0 .42rem; letter-spacing: -.035e
   footer div { padding-left: 3.9rem }
 }
 @media (max-width: 360px) {
-  header a { max-width: 9em; text-align: right }
   nav { font-size: .96rem; gap: .75rem }
   .primary { padding-inline: .95rem }
 }
