@@ -1,0 +1,9 @@
+/target/
+/dist/
+/docs/evidence/
+/resources/UI sample.png
+/HANDOFF.md
+/BUILD-REPORT.md
+/PROGRESS.md
+/WaktuSholat-Codex-Handoff*.md
+.DS_Store
