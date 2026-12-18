@@ -1,5 +1,7 @@
 /target/
-/dist/
+/dist/*
+!/dist/WaktuSholat-1.0.0-universal.zip
+!/dist/WaktuSholat-1.0.0-universal.zip.sha256
 /docs/evidence/
 /resources/UI sample.png
 /HANDOFF.md

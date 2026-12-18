@@ -11,7 +11,17 @@ It uses Rust and native AppKit and runs on Apple silicon and Intel Macs.
 - Set early reminders and play your own local adhan while the app is running and your Mac is awake.
 - Choose English, Indonesian or Arabic separately for the interface and prayer names.
 
-This is a source preview. No audio, downloaded schedules or packaged app are included.
+## Download for Mac
+
+[Download WaktuSholat 1.0.0 (ZIP)](https://raw.githubusercontent.com/yudopr/WaktuSholat/main/dist/WaktuSholat-1.0.0-universal.zip)
+· [SHA-256 checksum](dist/WaktuSholat-1.0.0-universal.zip.sha256)
+
+Requires macOS 13 or later on Apple silicon or Intel. This build is ad-hoc signed
+and has not been notarized by Apple. macOS may block it from opening.
+
+Unzip the download and move `WaktuSholat.app` to Applications. Open it from there
+and look for the crescent in the menu bar. No audio or downloaded schedules are
+included.
 
 ## Build and inspect
 
@@ -56,7 +66,7 @@ cargo test --locked --test scraper_test live_two_cities_and_next_month -- --igno
 Source: [JadwalSholat.org](https://www.jadwalsholat.org/jadwal-sholat/monthly.php).
 The parser checks source city, full calendar month, timezone and all eight daily
 times. It applies no extra time correction. See [source contract](docs/SOURCE-CONTRACT.md).
-Public reuse/automated-use permission still needs clarification before distribution.
+Permission for automated access and reuse of the provider's schedule data remains unresolved.
 
 Settings, JSON caches and bounded diagnostic logs live under
 `~/Library/Application Support/WaktuSholat/`. Valid cache coverage can be used offline
